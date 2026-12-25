@@ -10,7 +10,7 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="使用 dumpdecrypted 砸壳时出现 Killed 9 的问题">
 <meta property="og:url" content="https://csl.cool/2018/07/25/ios-dev/dumpdecrypted-issue-killed-9-question/index.html">
-<meta property="og:site_name" content="CSL MEMO">
+<meta property="og:site_name" content="CSL Memo">
 <meta property="og:description" content="这样一般是由于 dumpdecrypted.dylib  没有进行签名导致的，我们需要对它进行签名，下面是签名的方法  查看本地可用的证书 1security find-identity -v -p codesigning 这里可以查看 Mac 上已经安装的开发者证书  dylib 签名 1codesign --force --verify --verbose --sign &quot;iPhon">
 <meta property="og:locale" content="en_US">
 <meta property="article:published_time" content="2018-07-25T10:39:54.000Z">
@@ -55,7 +55,7 @@
     <!-- rss -->
     
     
-      <link rel="alternate" href="/true" title="CSL MEMO" type="application/atom+xml" />
+      <link rel="alternate" href="/true" title="CSL Memo" type="application/atom+xml" />
     
     <!-- umami web analytics -->
     <!-- <script async defer data-website-id="ef8530fb-8585-46e1-aba4-f66f53625458" src="http://csl.cool:3000/umami.js"></script> -->
